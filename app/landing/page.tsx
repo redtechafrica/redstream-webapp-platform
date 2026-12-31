@@ -7,6 +7,7 @@ import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { Check, Play, Tv, Smartphone, Laptop, Monitor, Gamepad, HelpCircle, MessageCircle, Star } from "lucide-react"
 import { AuthModal } from "@/components/auth-modal"
+import CopyrightYear from "@/components/copyright-year"
 
 // Featured content for the hero section
 const featuredContent = [
@@ -620,7 +621,7 @@ export default function LandingPage() {
           </div>
 
           <div className="mt-8 text-center">
-            <p className="text-sm text-gray-500">© {new Date().getFullYear()} REDSTREAM. All rights reserved.</p>
+            <p className="text-sm text-gray-500">© <CopyrightYear /> REDSTREAM. All rights reserved.</p>
           </div>
         </div>
       </footer>

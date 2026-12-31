@@ -1,10 +1,9 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Facebook, Twitter, Instagram, Youtube, Mail } from "lucide-react"
+import CopyrightYear from "@/components/copyright-year"
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear()
-
   return (
     <footer className="bg-black text-gray-400 py-12 border-t border-gray-800">
       <div className="container mx-auto px-4">
@@ -142,7 +141,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="mt-8 text-center text-sm">
-          <p>&copy; {currentYear} REDSTREAM. All rights reserved.</p>
+          <p>&copy; <CopyrightYear /> REDSTREAM. All rights reserved.</p>
         </div>
       </div>
     </footer>

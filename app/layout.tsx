@@ -8,6 +8,10 @@ import { TransitionProvider } from "@/components/transition-provider"
 
 const inter = Inter({ subsets: ["latin"] })
 
+// Rebuild the static pages at most once a day, so the copyright year in the
+// served HTML rolls over without a deploy.
+export const revalidate = 86400
+
 export const metadata: Metadata = {
   title: "REDSTREAM - African Stories, Global Stage",
   description: "Stream exclusive original content and curated classics from across Africa and beyond.",
